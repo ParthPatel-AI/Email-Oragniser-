@@ -1,0 +1,9 @@
+# Keep the app private to this computer: it holds your Gmail session and can use your Claude sign-in.
+[server]
+address = "localhost"
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 1          # MB: the credentials JSON is tiny
+
+[browser]
+gatherUsageStats = false   # no usage telemetry

@@ -1,0 +1,26 @@
+# --- Secrets: never commit ---
+credentials.json
+client_secret*.json
+token.json
+*.token.json
+.env
+.env.*
+.streamlit/secrets.toml
+
+# --- Your mail data (senders, subjects, your own rules) ---
+custom_rules.json
+rules.json
+rules.backup.json
+review.csv
+
+# --- Local tooling and environments ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.claude/
+.agents/
+.vscode/
+.idea/
+.DS_Store
